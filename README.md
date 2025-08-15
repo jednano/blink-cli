@@ -1,5 +1,9 @@
 # blink-cli
 
+> **⚠️ DEPRECATED:** This package is no longer maintained.
+> The original [`blink`](https://www.npmjs.com/package/blink) package was sold.
+> This package will not receive updates and may no longer function as originally intended.
+
 The blink command line interface.
 
 ## Usage
@@ -18,7 +22,7 @@ $ blink --help
 
     -h, --help     output help information
     -v, --version  output version information
-    
+
 $ blink compile --help
 
   Compile Blink stylesheets to CSS (defaults in color)

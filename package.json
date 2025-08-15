@@ -1,7 +1,8 @@
 {
   "name": "blink-cli",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "description": "The blink command line interface.",
+  "deprecated": true,
   "bin": {
     "blink": "./bin/blink"
   },
@@ -28,7 +29,6 @@
   "homepage": "https://github.com/blinkjs/blink-cli",
   "preferGlobal": true,
   "dependencies": {
-    "blink": "^4.0",
     "cli-color": "^0.3.2",
     "gitlike-cli": "^0.1.0",
     "vinyl-fs": "^0.3.7"
